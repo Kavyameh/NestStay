@@ -14,7 +14,7 @@ function AdminCancellations() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://https://neststay-backend.onrender.com/api/bookings/cancellation-requests",
+        "https://neststay-backend.onrender.com/api/bookings/cancellation-requests",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -62,7 +62,7 @@ function AdminCancellations() {
       const token = localStorage.getItem("token");
 
       const response = await axios.patch(
-        `http://https://neststay-backend.onrender.com/api/bookings/${bookingId}/cancellation-review`,
+        `https://neststay-backend.onrender.com/api/bookings/${bookingId}/cancellation-review`,
         { action, adminNote },
         {
           headers: {

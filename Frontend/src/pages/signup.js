@@ -34,7 +34,7 @@ function Signup() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://https://neststay-backend.onrender.com/api/auth/signup",
+        "https://neststay-backend.onrender.com/api/auth/signup",
         {
           name: user.name.trim(),
           email: user.email.trim(),

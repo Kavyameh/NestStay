@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-const API_URL = "http://https://neststay-backend.onrender.com/api";
+const API_URL = "https://neststay-backend.onrender.com/api";
 
 function PaymentModal({
   closeModal,

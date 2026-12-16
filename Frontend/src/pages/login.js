@@ -40,14 +40,15 @@ function Login() {
     try {
       setLoading(true);
 
-      const response =
-        axios.post(
-          "https://neststay-backend.onrender.com",
-          {
-            email,
-            password
-          }
-        );
+      
+const response = await axios.post(
+  "https://neststay-backend.onrender.com/api/auth/login",
+  {
+    email: user.email.trim(),
+    password: user.password
+  }
+);
+
 
       localStorage.setItem("token", response.data.token);
 

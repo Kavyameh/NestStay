@@ -4,7 +4,7 @@ import axios from "axios";
 import Navbar from "../components/navbar";
 import "../styles/hostavailability.css";
 
-const API = "http://https://neststay-backend.onrender.com/api";
+const API = "https://neststay-backend.onrender.com/api";
 
 const getLocalDate = (date) => {
   const d = new Date(date);

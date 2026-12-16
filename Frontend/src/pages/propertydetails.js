@@ -34,7 +34,7 @@ function Propertydetails() {
         setError("");
 
         const response = await axios.get(
-          `http://https://neststay-backend.onrender.com/api/properties/${id}`
+          `https://neststay-backend.onrender.com/api/properties/${id}`
         );
 
         if (active) {

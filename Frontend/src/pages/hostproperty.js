@@ -15,7 +15,7 @@ function Hostproperties() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://https://neststay-backend.onrender.com/api/properties/my-properties",
+        "https://neststay-backend.onrender.com/api/properties/my-properties",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -51,7 +51,7 @@ function Hostproperties() {
       const token = localStorage.getItem("token");
 
       await axios.delete(
-        `http://https://neststay-backend.onrender.com/api/properties/${id}`,
+        `https://neststay-backend.onrender.com/api/properties/${id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`

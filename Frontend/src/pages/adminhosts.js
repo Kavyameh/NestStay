@@ -23,7 +23,7 @@ function Adminhosts() {
       setFetching(true);
 
       const response = await axios.get(
-        "http://https://neststay-backend.onrender.com/api/admin/users?role=host",
+        "https://neststay-backend.onrender.com/api/admin/users?role=host",
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -58,7 +58,7 @@ function Adminhosts() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://https://neststay-backend.onrender.com/api/auth/admin/hosts",
+        "https://neststay-backend.onrender.com/api/auth/admin/hosts",
         host,
         {
           headers: { Authorization: `Bearer ${token}` }
@@ -91,7 +91,7 @@ function Adminhosts() {
       setUpdatingId(hostUser._id);
 
       const response = await axios.patch(
-        `http://https://neststay-backend.onrender.com/api/admin/hosts/${hostUser._id}/status`,
+        `https://neststay-backend.onrender.com/api/admin/hosts/${hostUser._id}/status`,
         { isActive: newStatus },
         {
           headers: { Authorization: `Bearer ${token}` }

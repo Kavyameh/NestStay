@@ -44,7 +44,7 @@ function Resetpassword() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://https://neststay-backend.onrender.com/api/auth/reset-password",
+        "https://neststay-backend.onrender.com/api/auth/reset-password",
         { token, password }
       );
 
