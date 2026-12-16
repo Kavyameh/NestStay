@@ -3398,6 +3398,38 @@ textarea {
   }
 }
 
+/* Mobile-only property section spacing fix */
+@media screen and (max-width: 768px) {
+
+  .properties-section {
+    padding-top: 32px;
+    margin-top: 12px;
+  }
+
+  .property-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .property-heading h2 {
+    margin-top: 8px;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+
+  .property-heading p {
+    line-height: 1.5;
+  }
+
+  .property-grid {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
 
 
 
