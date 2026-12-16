@@ -14,6 +14,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 // Import routes
+
 const adminRoutes = require("./routes/adminroutes");
 const paymentRoutes = require("./routes/paymentroutes");
 const bookingRoutes = require("./routes/bookingroutes");
@@ -21,6 +22,7 @@ const authRoutes = require("./routes/authroutes");
 const propertyRoutes = require("./routes/propertyroutes");
 const availabilityRoutes = require("./routes/availabilityroutes");
 const hostRoutes = require("./routes/hostroutes");
+const Property = require("./models/property");
 
 const app = express();
 
@@ -80,12 +82,19 @@ try {
 }
 
 // MongoDB connection
+
+// MongoDB connection
 mongoose
   .connect(MONGO_URI)
-  .then(() => {
+  .then(async () => {
     console.log("MongoDB Connected Successfully");
     console.log("Database:", mongoose.connection.name);
     console.log("Host:", mongoose.connection.host);
+
+    const count = await Property.countDocuments();
+
+    console.log("Collection:", Property.collection.name);
+    console.log("Properties found:", count);
 
     app.listen(PORT, () => {
       console.log(`Server running on port ${PORT}`);
