@@ -25,6 +25,7 @@ function Propertydetails() {
   const [reviews, setReviews] = useState([]);
   const [reviewLoading, setReviewLoading] = useState(false);
 
+  // Fetch property details
   useEffect(() => {
     let active = true;
 
@@ -40,7 +41,6 @@ function Propertydetails() {
         if (active) {
           setProperty(response.data.property || response.data);
         }
-
       } catch (err) {
         console.error("Property loading error:", err);
 
@@ -50,7 +50,6 @@ function Propertydetails() {
             "Unable to load property details."
           );
         }
-
       } finally {
         if (active) {
           setLoading(false);
@@ -64,6 +63,83 @@ function Propertydetails() {
       active = false;
     };
   }, [id]);
+
+  // Save scroll position when page is refreshed
+  useEffect(() => {
+    const scrollKey = `property-details-scroll-${id}`;
+
+    const saveScrollPosition = () => {
+      sessionStorage.setItem(
+        scrollKey,
+        String(window.scrollY)
+      );
+    };
+
+    window.addEventListener("scroll", saveScrollPosition, {
+      passive: true
+    });
+
+    window.addEventListener("pagehide", saveScrollPosition);
+
+    return () => {
+      window.removeEventListener("scroll", saveScrollPosition);
+      window.removeEventListener("pagehide", saveScrollPosition);
+    };
+  }, [id]);
+
+  // Restore scroll position after property images load
+  useEffect(() => {
+    if (!property) return;
+
+    let cancelled = false;
+
+    const restorePosition = async () => {
+      const scrollKey = `property-details-scroll-${id}`;
+      const savedPosition = sessionStorage.getItem(scrollKey);
+
+      if (savedPosition === null) return;
+
+      const images = Array.from(
+        document.querySelectorAll(
+          ".property-gallery-section img"
+        )
+      );
+
+      await Promise.all(
+        images.map((img) => {
+          if (img.complete) {
+            return img.decode().catch(() => {});
+          }
+
+          return new Promise((resolve) => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+          });
+        })
+      );
+
+      if (cancelled) return;
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (!cancelled) {
+            window.scrollTo({
+              top: Number(savedPosition),
+              behavior: "instant"
+            });
+
+            sessionStorage.removeItem(scrollKey);
+          }
+        });
+      });
+    };
+
+    restorePosition();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [property, id]);
 
   const handleBooking = () => {
     const token = localStorage.getItem("token");
@@ -170,7 +246,6 @@ function Propertydetails() {
 
         {/* PROPERTY HEADER */}
         <section className="details-header property-details-hero">
-
           <div>
             <span className="property-details-eyebrow">
               DISCOVER YOUR NEXT STAY
@@ -189,12 +264,10 @@ function Propertydetails() {
               ? `${property.rating} / 5`
               : "New listing"}
           </div>
-
         </section>
 
         {/* PROPERTY IMAGE GALLERY */}
         <section className="details-gallery property-gallery-section">
-
           {images.length > 0 ? (
             <Slider {...sliderSettings}>
               {images.map((image, index) => (
@@ -215,7 +288,6 @@ function Propertydetails() {
               <p>No property images available.</p>
             </div>
           )}
-
         </section>
 
         {/* PROPERTY INFORMATION AND BOOKING */}
