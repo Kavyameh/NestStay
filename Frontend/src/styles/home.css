@@ -3430,6 +3430,37 @@ textarea {
   }
 }
 
+/* NestStay mobile layout fix only */
+@media (max-width: 768px) {
+  .home-page {
+    overflow-x: hidden;
+  }
+
+  .home-page .properties-section {
+    padding: 40px 16px 24px !important;
+    margin-top: 20px !important;
+  }
+
+  .home-page .property-heading {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .home-page .property-heading h2 {
+    margin: 0 0 10px;
+    line-height: 1.4;
+  }
+
+  .home-page .property-grid {
+    margin-top: 20px;
+    width: 100%;
+  }
+}
+
 
 
 
