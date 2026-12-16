@@ -62,8 +62,8 @@ function Home() {
         setLoading(true);
         setError("");
 
-        const response = await axios.get(
-          "http://localhost:5000/api/properties"
+        const response = await 
+         axios.get("https://neststay-backend.onrender.com")
         );
 
         // Support both an array response and { properties: [...] }
