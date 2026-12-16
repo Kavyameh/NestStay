@@ -60,16 +60,16 @@ function Home() {
     const fetchProperties = async () => {
       try {
         setLoading(true);
-        setError("");
+setError("");
 
-        const response = await 
-         axios.get("https://neststay-backend.onrender.com")
-        );
+const response = await axios.get(
+  "https://neststay-backend.onrender.com/api/properties"
+);
 
-        // Support both an array response and { properties: [...] }
-        const propertyData = Array.isArray(response.data)
-          ? response.data
-          : response.data?.properties;
+// Support both an array response and { properties: [...] }
+const propertyData = Array.isArray(response.data)
+  ? response.data
+  : response.data?.properties;
 
         if (!Array.isArray(propertyData)) {
           throw new Error("Unexpected properties API response format.");
