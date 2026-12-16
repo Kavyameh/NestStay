@@ -24,7 +24,7 @@ function Editproperty() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          `http://localhost:5000/api/properties/${id}`,
+          `http://https://neststay-backend.onrender.com/api/properties/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -63,7 +63,7 @@ function Editproperty() {
       const token = localStorage.getItem("token");
 
       await axios.put(
-        `http://localhost:5000/api/properties/${id}`,
+        `http://https://neststay-backend.onrender.com/api/properties/${id}`,
         property,
         {
           headers: {

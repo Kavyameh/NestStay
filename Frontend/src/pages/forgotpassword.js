@@ -25,7 +25,7 @@ function Forgotpassword() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/auth/forgot-password",
+        "http://https://neststay-backend.onrender.com/api/auth/forgot-password",
         { email: normalizedEmail }
       );
 

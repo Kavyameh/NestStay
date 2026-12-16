@@ -17,7 +17,7 @@ function AdminUsers() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          "http://localhost:5000/api/admin/users",
+          "http://https://neststay-backend.onrender.com/api/admin/users",
           {
             headers: {
               Authorization: `Bearer ${token}`

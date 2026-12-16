@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback } from "react";
 import axios from "axios";
 import Navbar from "../components/navbar";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "http://https://neststay-backend.onrender.com/api";
 
 function Adminbookings() {
   const [search, setSearch] = useState("");

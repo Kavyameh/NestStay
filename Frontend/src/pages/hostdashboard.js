@@ -5,7 +5,7 @@ import Navbar from "../components/navbar";
 import { Link } from "react-router-dom";
 import "../styles/hostdashboard.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://https://neststay-backend.onrender.com/api";
 
 const formatCurrency = (amount) =>
   new Intl.NumberFormat("en-IN", {

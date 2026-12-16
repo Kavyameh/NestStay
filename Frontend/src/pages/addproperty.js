@@ -82,7 +82,7 @@ function Addproperty() {
       const token = localStorage.getItem("token");
 
       await axios.post(
-        "http://localhost:5000/api/properties",
+        "http://https://neststay-backend.onrender.com/api/properties",
         formData,
         {
           headers: {

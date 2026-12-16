@@ -23,7 +23,7 @@ function Changepassword() {
       const token = localStorage.getItem("token");
 
       const response = await axios.post(
-        "http://localhost:5000/api/auth/change-password",
+        "http://https://neststay-backend.onrender.com/api/auth/change-password",
         passwords,
         {
           headers: {

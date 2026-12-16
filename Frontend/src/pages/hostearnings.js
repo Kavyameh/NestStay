@@ -16,7 +16,7 @@ function Hostearnings() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          "http://localhost:5000/api/bookings/host",
+          "http://https://neststay-backend.onrender.com/api/bookings/host",
           {
             headers: {
               Authorization: `Bearer ${token}`

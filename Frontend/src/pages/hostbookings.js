@@ -4,7 +4,7 @@ import axios from "axios";
 import Navbar from "../components/navbar";
 import "../styles/hostbookings.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "http://https://neststay-backend.onrender.com/api";
 
 function Hostbookings() {
   const [bookings, setBookings] = useState([]);
