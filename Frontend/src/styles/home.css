@@ -3512,5 +3512,329 @@ textarea {
   }
 }
 
+/* NESTSTAY PROPERTY DETAILS - MOBILE FIX */
+@media screen and (max-width: 768px) {
+
+  /* Property header */
+  .property-details-container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .property-details-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .property-details-hero h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 8px 0;
+  }
+
+  /* Fix image carousel: one image at a time */
+  .property-gallery-section {
+    width: 100%;
+    margin: 0 auto 32px;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slider,
+  .property-gallery-section .slick-list {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slide {
+    width: 100% !important;
+  }
+
+  .property-gallery-section .slick-slide > div {
+    width: 100%;
+  }
+
+  .property-gallery-image-wrapper {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .property-gallery-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* Reduce excessive gap before About section */
+  .property-details-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 24px;
+  }
+
+  .property-information {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .property-booking-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* NESTSTAY PROPERTY DETAILS - MOBILE FIX */
+@media screen and (max-width: 768px) {
+
+  /* Property header */
+  .property-details-container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .property-details-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .property-details-hero h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 8px 0;
+  }
+
+  /* Fix image carousel: one image at a time */
+  .property-gallery-section {
+    width: 100%;
+    margin: 0 auto 32px;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slider,
+  .property-gallery-section .slick-list {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slide {
+    width: 100% !important;
+  }
+
+  .property-gallery-section .slick-slide > div {
+    width: 100%;
+  }
+
+  .property-gallery-image-wrapper {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .property-gallery-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* Reduce excessive gap before About section */
+  .property-details-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 24px;
+  }
+
+  .property-information {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .property-booking-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* NESTSTAY PROPERTY DETAILS - MOBILE FIX */
+@media screen and (max-width: 768px) {
+
+  /* Property header */
+  .property-details-container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .property-details-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .property-details-hero h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 8px 0;
+  }
+
+  /* Fix image carousel: one image at a time */
+  .property-gallery-section {
+    width: 100%;
+    margin: 0 auto 32px;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slider,
+  .property-gallery-section .slick-list {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slide {
+    width: 100% !important;
+  }
+
+  .property-gallery-section .slick-slide > div {
+    width: 100%;
+  }
+
+  .property-gallery-image-wrapper {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .property-gallery-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* Reduce excessive gap before About section */
+  .property-details-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 24px;
+  }
+
+  .property-information {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .property-booking-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+/* NESTSTAY PROPERTY DETAILS - MOBILE FIX */
+@media screen and (max-width: 768px) {
+
+  /* Property header */
+  .property-details-container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .property-details-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .property-details-hero h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 8px 0;
+  }
+
+  /* Fix image carousel: one image at a time */
+  .property-gallery-section {
+    width: 100%;
+    margin: 0 auto 32px;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slider,
+  .property-gallery-section .slick-list {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .property-gallery-section .slick-slide {
+    width: 100% !important;
+  }
+
+  .property-gallery-section .slick-slide > div {
+    width: 100%;
+  }
+
+  .property-gallery-image-wrapper {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .property-gallery-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* Reduce excessive gap before About section */
+  .property-details-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 24px;
+  }
+
+  .property-information {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .property-booking-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
 
 
