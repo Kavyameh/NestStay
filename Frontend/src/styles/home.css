@@ -3838,3 +3838,15 @@ textarea {
 }
 
 
+/* Fix navbar overlapping property title */
+@media (max-width: 768px) {
+  .property-details-container {
+    padding-top: 90px !important;
+  }
+
+  .property-details-hero {
+    position: relative;
+    z-index: 1;
+    margin-top: 0;
+  }
+}
