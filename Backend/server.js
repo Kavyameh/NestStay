@@ -53,6 +53,19 @@ app.use("/api/host", hostRoutes);
 // Server configuration
 const PORT = process.env.PORT || 5000;
 const MONGO_URI = process.env.MONGO_URI;
+try {
+  const uri = new URL(MONGO_URI);
+
+  console.log("===== MONGODB DIAGNOSTICS =====");
+  console.log("Host:", uri.hostname);
+  console.log("Username:", decodeURIComponent(uri.username));
+  console.log("Database:", uri.pathname);
+  console.log("Auth Source:", uri.searchParams.get("authSource") || "default");
+  console.log("Password present:", Boolean(uri.password));
+  console.log("================================");
+} catch (error) {
+  console.log("MongoDB URI parsing failed:", error.message);
+}
 
 if (!MONGO_URI) {
   console.error("MONGO_URI missing. Check Backend/.env file.");
