@@ -368,15 +368,15 @@ function Propertydetails() {
 
             <div className="property-booking-divider" />
 
-            <div className="property-booking-info">
-              <span>Property</span>
-              <strong>{property.title}</strong>
-            </div>
+           <div className="property-booking-info">
+  <span>Property</span>
+  <strong>{property.title}</strong>
+</div>
 
-            <div className="property-booking-info">
-              <span>Location</span>
-              <strong>{property.location}</strong>
-            </div>
+<div className="property-booking-info">
+  <span>Location</span>
+  <strong>{property.location}</strong>
+</div>
 
             <button
               type="button"

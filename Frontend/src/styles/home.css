@@ -3850,3 +3850,58 @@ textarea {
     margin-top: 0;
   }
 }
+.property-booking-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.property-booking-info span,
+.property-booking-info strong {
+  display: inline-block;
+}
+/* DESKTOP PROPERTY DETAILS + NAVBAR FIX */
+@media (min-width: 769px) {
+
+  /* Navbar alignment */
+  .navbar {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 3000;
+  }
+
+  .navbar-inner {
+    width: 92% !important;
+    max-width: 1400px !important;
+    min-height: 85px;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    box-sizing: border-box;
+  }
+
+  .navbar-brand {
+    flex-shrink: 0;
+  }
+
+  /* Property title spacing below navbar */
+  .property-details-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 45px 0 70px;
+    box-sizing: border-box;
+  }
+
+  .property-details-hero {
+    position: relative;
+    margin-top: 0;
+    margin-bottom: 30px;
+  }
+
+  .property-details-hero h1 {
+    margin-top: 0;
+    line-height: 1.3;
+  }
+}
