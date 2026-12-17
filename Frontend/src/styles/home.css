@@ -3931,3 +3931,114 @@ textarea {
     margin-top: 35px;
   }
 }
+
+/* =====================================
+   NESTSTAY PROPERTY DETAILS - FINAL FIX
+===================================== */
+
+/* Keep navbar above page content */
+.navbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9999 !important;
+  width: 100% !important;
+}
+
+/* Desktop property page spacing */
+@media (min-width: 769px) {
+
+  .property-details-container {
+    position: relative !important;
+    z-index: 1 !important;
+    width: 90% !important;
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    padding: 55px 0 80px !important;
+    box-sizing: border-box !important;
+  }
+
+  .property-details-hero {
+    margin-top: 0 !important;
+    margin-bottom: 30px !important;
+  }
+
+  .property-details-hero h1 {
+    margin-top: 10px !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Gallery and booking section */
+  .details-content.property-details-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 360px !important;
+    align-items: start !important;
+    gap: 45px !important;
+    margin-top: 40px !important;
+  }
+
+  /* Booking card */
+  .details-booking-card.property-booking-card {
+    position: sticky !important;
+    top: 110px !important;
+    width: 100% !important;
+    padding: 30px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    border-radius: 20px !important;
+    height: fit-content !important;
+  }
+
+  .property-booking-card .property-details-eyebrow {
+    display: block !important;
+    margin-bottom: 16px !important;
+    line-height: 1.5 !important;
+  }
+
+  .property-booking-card h2 {
+    margin: 0 0 14px !important;
+    line-height: 1.4 !important;
+  }
+
+  .property-booking-card > p {
+    margin: 0 0 20px !important;
+    line-height: 1.7 !important;
+  }
+
+  .property-booking-divider {
+    margin: 20px 0 !important;
+  }
+
+  /* Property and location details */
+  .property-booking-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 7px !important;
+    margin: 18px 0 !important;
+    line-height: 1.5 !important;
+  }
+
+  .property-booking-info span {
+    color: #777 !important;
+    font-size: 13px !important;
+  }
+
+  .property-booking-info strong {
+    color: #174c4f !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .property-booking-card .details-booking-button {
+    width: 100% !important;
+    margin-top: 18px !important;
+    padding: 15px !important;
+  }
+
+  .property-booking-card .property-booking-note {
+    margin: 16px 0 0 !important;
+    line-height: 1.6 !important;
+    font-size: 12px !important;
+  }
+}
