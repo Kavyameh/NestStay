@@ -607,3 +607,22 @@
   font-weight: 600;
 }
 
+/* GLOBAL DASHBOARD TOP SPACING FIX */
+
+@media (min-width: 769px) {
+  .admin-dashboard,
+  .host-dashboard,
+  .customer-dashboard {
+    padding-top: 20px !important;
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard,
+  .host-dashboard,
+  .customer-dashboard {
+    padding-top: 14px !important;
+    margin-top: 0 !important;
+  }
+}
