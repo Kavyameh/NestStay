@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -311,7 +310,7 @@ function Propertydetails() {
               <div className="property-feature">
                 <span>⌂</span>
                 <div>
-                  <strong>Entire property</strong>
+                  <strong>Entire property:</strong>
                   <small>Comfort and privacy</small>
                 </div>
               </div>
@@ -319,7 +318,7 @@ function Propertydetails() {
               <div className="property-feature">
                 <span>♧</span>
                 <div>
-                  <strong>Great location</strong>
+                  <strong>Great location:</strong>
                   <small>{property.location}</small>
                 </div>
               </div>
@@ -327,7 +326,7 @@ function Propertydetails() {
               <div className="property-feature">
                 <span>★</span>
                 <div>
-                  <strong>Guest experience</strong>
+                  <strong>Guest experience:</strong>
                   <small>
                     {Number(property.rating) > 0
                       ? `${property.rating} / 5 rating`
@@ -368,15 +367,15 @@ function Propertydetails() {
 
             <div className="property-booking-divider" />
 
-           <div className="property-booking-info">
-  <span>Property</span>
-  <strong>{property.title}</strong>
-</div>
+            <div className="property-booking-info">
+              <span>Property:</span>
+              <strong>{property.title}</strong>
+            </div>
 
-<div className="property-booking-info">
-  <span>Location</span>
-  <strong>{property.location}</strong>
-</div>
+            <div className="property-booking-info">
+              <span>Location:</span>
+              <strong>{property.location}</strong>
+            </div>
 
             <button
               type="button"
