@@ -4042,3 +4042,93 @@ textarea {
     font-size: 12px !important;
   }
 }
+
+/* FINAL PROPERTY PAGE SPACING FIX */
+
+/* Desktop */
+@media (min-width: 769px) {
+  .property-details-container {
+    padding-top: 18px !important;
+  }
+
+  .property-details-hero {
+    margin-top: 0 !important;
+    margin-bottom: 24px !important;
+  }
+
+  .details-content.property-details-layout {
+    grid-template-columns: minmax(0, 1fr) 360px !important;
+    gap: 35px !important;
+    margin-top: 28px !important;
+  }
+
+  .details-booking-card.property-booking-card {
+    position: sticky !important;
+    top: 95px !important;
+    padding: 26px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .property-details-container {
+    padding-top: 18px !important;
+  }
+
+  .details-content.property-details-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+    margin-top: 24px !important;
+  }
+
+  .details-booking-card.property-booking-card {
+    position: relative !important;
+    top: auto !important;
+    width: 100% !important;
+    padding: 24px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    border-radius: 18px !important;
+  }
+
+  .property-booking-card .property-details-eyebrow {
+    display: block !important;
+    margin-bottom: 12px !important;
+  }
+
+  .property-booking-card h2 {
+    margin: 0 0 12px !important;
+  }
+
+  .property-booking-card > p {
+    line-height: 1.6 !important;
+    margin-bottom: 16px !important;
+  }
+
+  .property-booking-divider {
+    margin: 18px 0 !important;
+  }
+
+  .property-booking-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+    margin: 16px 0 !important;
+  }
+
+  .property-booking-card .details-booking-button {
+    width: 100% !important;
+    margin-top: 16px !important;
+    padding: 15px !important;
+  }
+
+  .property-booking-card .property-booking-note {
+    margin-top: 14px !important;
+    line-height: 1.6 !important;
+  }
+}
+
