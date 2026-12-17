@@ -3918,3 +3918,16 @@ textarea {
   align-items: baseline;
   gap: 5px;
 }
+/* Desktop spacing for booking card */
+@media (min-width: 769px) {
+  .property-booking-card {
+    margin-top: 20px;
+    padding: 28px !important;
+    box-sizing: border-box;
+  }
+
+  .property-details-layout {
+    gap: 40px;
+    margin-top: 35px;
+  }
+}
